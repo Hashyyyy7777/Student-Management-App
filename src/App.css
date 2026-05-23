@@ -1,0 +1,66 @@
+body{
+  font-family: Arial, sans-serif;
+  background-color: aqua;
+  margin: 0;
+  padding: 0;
+ 
+}
+.student-container{
+  
+  margin: 10px, auto;
+  background-color: aliceblue;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  
+}
+.empty-text{
+  text-align: center;
+  color: black;
+ 
+}
+.student-name{
+  color: black;
+  padding: 15px;
+  
+
+}
+.delete{
+  background-color: rgb(224, 207, 194);
+  
+  color: black;
+ 
+
+}
+  
+.students-list{
+ 
+ 
+  
+}
+.student-item{
+  display: flex;
+  color: black;
+}
+.student-name{
+  font-size: 16px;
+  color: black;
+}
+.form{
+  padding: 25px;
+  text-align: center;
+ 
+}
+.input{
+  padding: 10px;
+  justify-content: space-between;
+}
+.input2{
+  padding: 10px;
+ justify-content: space-between;
+}
+.button{
+  padding: 10px;
+ font-size: 10px;
+
+}
